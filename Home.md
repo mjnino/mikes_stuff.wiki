@@ -17,6 +17,7 @@ Here's some info about the bullets below which are important bullets, or else wh
 - Important thing 2
 - What if I want to number these important things?
 
-##Maybe a file would look good here
+##Maybe an image would look good here
 - This is a note to say that I'm going to try to add a file here. Let's add one as the second bullet item.
 - Here's a file: (Woops, I jumped the gun. I have to add some files first.)
+![test cart at 3x](https://github.com/mjnino/mikes_stuff/blob/master/test/cart@3x.png)
